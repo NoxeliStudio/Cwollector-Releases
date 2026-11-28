@@ -1,24 +1,24 @@
 {
   "published": true,
-  "version_name": "0.4.10-beta",
-  "version_code": 45,
-  "apk_url": "https://github.com/NoxeliStudio/Cwollector-Releases/releases/tag/v0.4.10-beta",
-  "release_url": "https://github.com/NoxeliStudio/Cwollector-Releases/releases/tag/v0.4.10-beta",
-  "download_url": "https://github.com/NoxeliStudio/Cwollector-Releases/releases/download/v0.4.10-beta/Cwollector-0.4.10-beta-signed.apk",
+  "version_name": "0.4.11-beta",
+  "version_code": 46,
+  "apk_url": "https://github.com/NoxeliStudio/Cwollector-Releases/releases/tag/v0.4.11-beta",
+  "release_url": "https://github.com/NoxeliStudio/Cwollector-Releases/releases/tag/v0.4.11-beta",
+  "download_url": "https://github.com/NoxeliStudio/Cwollector-Releases/releases/download/v0.4.11-beta/Cwollector-0.4.11-beta-signed.apk",
   "mandatory": false,
   "prerelease": true,
-  "sha256": "7daa4b5bf51075c78390c18b42d5281819531f044746cbcf8a47746a2c2b4e75",
-  "headline": "Un meilleur début de partie 🐾",
+  "sha256": "d53112fb61f3ffb5c97f3c7d22cb1ae1938456022b2cee49d9e2af5548eba3bc",
+  "headline": "Talents, défis de la semaine et Ombres ✨",
   "sections": [
     {
       "title": "NOUVEAU",
       "items": [
-        "La Tour des Cwoks est mieux dosée au début : on y progresse au rythme de sa collection.",
-        "Les familles Arcaniste et Pirate arrivent plus tôt : plus de cartes différentes dès les premiers packs.",
-        "La Boutique ouvrira au lancement officiel du jeu.",
-        "Petites corrections."
+        "Défis de la semaine : 3 défis renouvelés chaque lundi dans l'écran Missions, et un Pack Légendaire+ si tu les réussis tous.",
+        "Tour des Cwoks : chaque famille a maintenant un talent (Abordage du Pirate, Esquive du Shinobi, Festin du Cuisinier…). Compose ton équipe malin !",
+        "Les ennemis de la Tour deviennent de vraies Ombres, sombres et inquiétantes.",
+        "Petites retouches d'affichage."
       ]
     }
   ],
-  "notes": "🐾 NOUVEAU\n• La Tour des Cwoks est mieux dosée au début : on y progresse au rythme de sa collection.\n• Les familles Arcaniste et Pirate arrivent plus tôt : plus de cartes différentes dès les premiers packs.\n• La Boutique ouvrira au lancement officiel du jeu.\n• Petites corrections."
+  "notes": "✨ NOUVEAU\n• Défis de la semaine : 3 défis renouvelés chaque lundi dans l'écran Missions, et un Pack Légendaire+ si tu les réussis tous.\n• Tour des Cwoks : chaque famille a maintenant un talent (Abordage du Pirate, Esquive du Shinobi, Festin du Cuisinier…). Compose ton équipe malin !\n• Les ennemis de la Tour deviennent de vraies Ombres, sombres et inquiétantes.\n• Petites retouches d'affichage."
 }

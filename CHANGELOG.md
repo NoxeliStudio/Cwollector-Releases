@@ -1,5 +1,21 @@
 # Patchnotes Cwollector
 
+## 0.4.11-beta — 28/11/2026
+
+✨ NOUVEAU
+• Défis de la semaine : 3 défis renouvelés chaque lundi dans l'écran Missions, et un Pack Légendaire+ si tu les réussis tous.
+• Tour des Cwoks : chaque famille a maintenant un talent (Abordage du Pirate, Esquive du Shinobi, Festin du Cuisinier…). Compose ton équipe malin !
+• Les ennemis de la Tour deviennent de vraies Ombres, sombres et inquiétantes.
+• Petites retouches d'affichage.
+
+- Android : APK Release signé officiel Noxeli Studio.
+- versionCode : 46.
+- Statut pré-release : true.
+- Mise à jour obligatoire : false.
+
+Téléchargement officiel : [Cwollector 0.4.11 Beta](https://github.com/NoxeliStudio/Cwollector-Releases/releases/tag/v0.4.11-beta)
+
+
 ## 0.4.10-beta — 17/11/2026
 
 🐾 NOUVEAU
